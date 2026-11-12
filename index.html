@@ -1,961 +1,262 @@
-<!DOCTYPE html>
-<html>
-
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="arrow" data-motion>
 <head>
-	<title>Roman Albano's Personal Portfolio Website</title>
-	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="format-detection" content="telephone=no">
-	<meta name="apple-mobile-web-app-capable" content="yes">
-	<meta name="author" content="Roman Albano">
-	<meta name="keywords" content="Roman Albano">
-	<meta name="description" content="Roman Albano's Personal Portfolio Website">
-
-	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet"
-		integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
-	<link rel="stylesheet" type="text/css" href="css/vendor.css">
-	<link rel="stylesheet" type="text/css" href="style.css">
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link
-		href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-		rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Roman Albano: accounting student at Rutgers Business School, Newark</title>
+<meta name="description" content="Portfolio of Roman Albano, a Rutgers–Newark accounting student and VITA tax preparer with a background in computer science.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Roman Albano: accounting student at Rutgers–Newark">
+<meta property="og:description" content="Accounting at Rutgers Business School, VITA tax preparation and community outreach.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#eeecea">
+<link rel="canonical" href="https://romanalbano.github.io/">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&family=Hanken+Grotesk:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #eeecea; --p-surface: #e4e1dd; --p-ink: #333231; --p-muted: #625f5b;
+  --p-accent: #5c6b54; --p-accent-ink: #ffffff; --p-action: #5c6b54; --p-action-ink: #ffffff;
+  --p-inv-bg: #333231; --p-inv-surface: #3e3d3c; --p-inv-ink: #eeecea; --p-inv-muted: #adaba9;
+  --p-inv-accent: #eeecea; --p-inv-accent-ink: #333231; --p-inv-action: #eeecea; --p-inv-action-ink: #333231;
+  --font-display: "Newsreader", Georgia, serif;
+  --font-text: "Hanken Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.018em;
+  --display-tracking-xl: -0.025em;
+  --ly-scale: 1.06;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+<style>
+  #volunteering .panel { --p-h: 400px; }
+  #volunteering .card p { color: var(--ink); }
+  .tools { display: flex; flex-wrap: wrap; gap: var(--s-4); margin-top: var(--s-5); }
+  .tools img { width: 32px; height: 32px; }
+  @media (min-width: 640px) and (max-width: 1023px) { #volunteering { --h: 2; } #volunteering .panel { --p-h: calc(66svh - 222px); } }
+  @media (max-width: 639px) { #volunteering .panel { --p-h: 320px; } }
+  @media (max-width: 639px) { .hero .ly-float { display: none; } }
+  @media (max-width: 359px) { #story .grid.fill, #education .grid.fill { flex: none; } }
+</style>
 </head>
-
 <body>
-	<svg style="display: none;">
-		<symbol id="github" viewBox="0 0 24 24">
-			<path
-				d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.42 7.86 10.95.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.19 1.78 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.72-1.55-2.55-.29-5.23-1.28-5.23-5.71 0-1.26.45-2.3 1.19-3.12-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.19a11.1 11.1 0 0 1 2.9-.39c.98 0 1.97.13 2.9.39 2.21-1.5 3.18-1.19 3.18-1.19.63 1.59.23 2.76.11 3.05.74.82 1.19 1.86 1.19 3.12 0 4.44-2.68 5.42-5.23 5.71.41.35.77 1.04.77 2.1 0 1.52-.01 2.75-.01 3.12 0 .31.21.68.79.56A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z" />
-		</symbol>
-	</svg>
-	<svg style="display: none;">
-		<symbol id="linkedin" viewBox="0 0 24 24">
-			<path
-				d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8h4V24h-4V8zM8 8h3.8v2.2h.05c.53-1 1.82-2.2 3.75-2.2 4 0 4.75 2.6 4.75 6V24h-4V15c0-2.16-.04-4.94-3-4.94-3 0-3.5 2.35-3.5 4.77V24h-4V8z" />
-		</symbol>
-	</svg>
-	<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
-		<defs>
-			<symbol id="random-1" viewBox="0 0 24 24">
-				<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-					color="currentColor">
-					<path
-						d="M12 21.998c-3.368.04-6.828-.434-8.207-1.388a4.35 4.35 0 0 1-1.589-1.998c-.508-1.31-.022-2.998.95-6.375C4.235 8.488 5.746 7.5 9.65 7.5h3.78c3.557 0 5.073.87 6.07 3.5">
-					</path>
-					<path
-						d="M7 8V6.364C7 3.954 9.015 2 11.5 2S16 3.954 16 6.364V8m-1.858 6.442c1.207-.731 2.26-.437 2.893.033c.259.192.389.288.465.288s.206-.096.465-.288c.633-.47 1.686-.764 2.893-.033c1.584.96 1.942 4.125-1.71 6.795c-.697.509-1.044.763-1.648.763s-.951-.254-1.647-.763c-3.653-2.67-3.295-5.836-1.711-6.795M10.5 11h2">
-					</path>
-				</g>
-			</symbol>
-			<symbol id="random-2" viewBox="0 0 24 24">
-				<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-					color="currentColor">
-					<path
-						d="M10 13.333c0-.31 0-.465.034-.592a1 1 0 0 1 .707-.707c.127-.034.282-.034.592-.034h1.334c.31 0 .465 0 .592.034a1 1 0 0 1 .707.707c.034.127.034.282.034.592V14a2 2 0 1 1-4 0z">
-					</path>
-					<path
-						d="M13.9 13.5h1.183c1.284 0 1.926 0 2.473-.116c1.582-.335 2.873-1.363 3.438-2.738c.195-.476.275-1.05.434-2.2c.06-.432.09-.648.061-.824c-.084-.514-.496-.936-1.05-1.074c-.192-.048-.433-.048-.915-.048H4.476c-.482 0-.724 0-.914.048c-.555.138-.967.56-1.051 1.074c-.029.176.001.392.061.824c.16 1.15.239 1.724.434 2.2c.565 1.375 1.856 2.403 3.438 2.738c.547.116 1.19.116 2.473.116H10.1">
-					</path>
-					<path
-						d="M3.5 11.5v2c0 3.771 0 5.657 1.106 6.828s2.888 1.172 6.45 1.172h1.888c3.562 0 5.343 0 6.45-1.172C20.5 19.157 20.5 17.271 20.5 13.5v-2m-5-5l-.077-.353c-.385-1.76-.578-2.64-1.036-3.144c-.458-.503-1.067-.503-2.285-.503h-.204c-1.218 0-1.827 0-2.285.503c-.458.504-.65 1.384-1.036 3.144L8.5 6.5">
-					</path>
-				</g>
-			</symbol>
-			<symbol id="random-3" viewBox="0 0 24 24">
-				<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
-					<path fill="currentColor"
-						d="M17 12.5a.5.5 0 1 0 0-1a.5.5 0 0 0 0 1m-5 0a.5.5 0 1 0 0-1a.5.5 0 0 0 0 1m-5 0a.5.5 0 1 0 0-1a.5.5 0 0 0 0 1">
-					</path>
-					<path
-						d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2S2 6.477 2 12c0 1.821.487 3.53 1.338 5L2.5 21.5l4.5-.838A9.96 9.96 0 0 0 12 22">
-					</path>
-				</g>
-			</symbol>
-			<symbol id="random-4" viewBox="0 0 24 24">
-				<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
-					<path
-						d="M17 11.6V15a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6v-3.4a.6.6 0 0 1 .6-.6h12.8a.6.6 0 0 1 .6.6M12 9c0-1 .714-2 2.143-2v0A2.857 2.857 0 0 0 17 4.143V3.5M8 9v-.5a3 3 0 0 1 3-3v0a2 2 0 0 0 2-2V3">
-					</path>
-					<path d="M16 11h2.5a2.5 2.5 0 0 1 0 5H17"></path>
-				</g>
-			</symbol>
-		</defs>
-	</svg>
-
-	<header id="header">
-		<div class="header-wrap d-flex align-items-center justify-content-between p-3" data-aos="fade">
-			<div class="main-logo"></div>
-			<nav id="navbar"><input id="menu-toggle" type="checkbox" /></nav>
-		</div>
-		<style>
-			* {
-				margin: 0;
-				padding: 0;
-				box-sizing: border-box;
-			}
-
-			.section-title {
-				font-size: 2rem;
-				font-weight: 700;
-				margin-bottom: 10px;
-				color: #333;
-			}
-
-			.section-subtitle {
-				font-size: 1rem;
-				color: #666;
-			}
-
-			.section-title-light {
-				color: #ffffff;
-			}
-
-			/* ===== PERSONAL BRANDING ===== */
-			#portfolio {
-				padding: 60px 20px 40px;
-			}
-
-			.pb-highlights {
-				display: grid;
-				grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-				gap: 16px;
-				max-width: 1100px;
-				margin: 0 auto 28px;
-				padding: 0 20px;
-			}
-
-			.pb-card {
-				background: #fff;
-				border-radius: 12px;
-				box-shadow: 0 3px 14px rgba(0, 0, 0, 0.08);
-				overflow: hidden;
-				display: flex;
-				flex-direction: column;
-				transition: transform 0.25s ease, box-shadow 0.25s ease;
-			}
-
-			.pb-card:hover {
-				transform: translateY(-4px);
-				box-shadow: 0 8px 24px rgba(0, 0, 0, 0.13);
-			}
-
-			.pb-card-img {
-				width: 100%;
-				height: 140px;
-				object-fit: cover;
-				display: block;
-			}
-
-			.pb-card-body {
-				padding: 14px 16px 16px;
-				flex: 1;
-				display: flex;
-				flex-direction: column;
-				gap: 4px;
-			}
-
-			.pb-card-era {
-				font-size: 0.68rem;
-				font-weight: 700;
-				text-transform: uppercase;
-				letter-spacing: 1.1px;
-				color: #0d6efd;
-			}
-
-			.pb-card-title {
-				font-size: 0.92rem;
-				font-weight: 700;
-				color: #1a1a1a;
-				line-height: 1.3;
-			}
-
-			.pb-card-year {
-				font-size: 0.72rem;
-				color: #aaa;
-				font-weight: 600;
-				text-transform: uppercase;
-				letter-spacing: 0.8px;
-				margin-top: auto;
-				padding-top: 6px;
-			}
-
-			.pb-timeline-wrap {
-				max-width: 1100px;
-				margin: 0 auto;
-				padding: 0 20px;
-				overflow: hidden;
-				max-height: 0;
-				opacity: 0;
-				transition: max-height 0.55s ease, opacity 0.4s ease;
-			}
-
-			.pb-timeline-wrap.open {
-				max-height: 3000px;
-				opacity: 1;
-			}
-
-			.pb-era-label {
-				font-size: 0.78rem;
-				font-weight: 700;
-				text-transform: uppercase;
-				letter-spacing: 1.2px;
-				color: #999;
-				border-bottom: 1px solid #eee;
-				padding-bottom: 6px;
-				margin: 28px 0 14px;
-			}
-
-			.pb-timeline-grid {
-				display: grid;
-				grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-				gap: 12px;
-			}
-
-			.pb-tl-card {
-				background: #fff;
-				border-radius: 10px;
-				box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
-				overflow: hidden;
-				transition: transform 0.2s ease;
-			}
-
-			.pb-tl-card:hover {
-				transform: translateY(-3px);
-			}
-
-			.pb-tl-card img {
-				width: 100%;
-				height: 110px;
-				object-fit: cover;
-				display: block;
-			}
-
-			.pb-tl-body {
-				padding: 10px 12px 12px;
-			}
-
-			.pb-tl-title {
-				font-size: 0.82rem;
-				font-weight: 700;
-				color: #222;
-				line-height: 1.3;
-				margin-bottom: 4px;
-			}
-
-			.pb-tl-year {
-				font-size: 0.68rem;
-				color: #bbb;
-				font-weight: 600;
-				text-transform: uppercase;
-				letter-spacing: 0.8px;
-			}
-
-			.pb-toggle-btn {
-				display: block;
-				margin: 20px auto 0;
-				background: none;
-				border: 2px solid #333;
-				color: #333;
-				font-size: 0.85rem;
-				font-weight: 700;
-				letter-spacing: 0.5px;
-				padding: 9px 28px;
-				border-radius: 30px;
-				cursor: pointer;
-				transition: background 0.2s, color 0.2s;
-			}
-
-			.pb-toggle-btn:hover {
-				background: #333;
-				color: #fff;
-			}
-
-			/* ===== VOLUNTEER SECTION ===== */
-			#volunteer {
-				padding: 60px 20px;
-				background-color: #f8f9fa;
-			}
-
-			.vol-grid {
-				display: grid;
-				grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-				gap: 28px;
-				max-width: 1200px;
-				margin: 0 auto;
-				padding: 0 24px;
-			}
-
-			.vol-card {
-				background: #fff;
-				border-radius: 14px;
-				overflow: hidden;
-				box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
-				transition: transform 0.3s ease, box-shadow 0.3s ease;
-				display: flex;
-				flex-direction: column;
-			}
-
-			.vol-card:hover {
-				transform: translateY(-5px);
-				box-shadow: 0 12px 32px rgba(0, 0, 0, 0.13);
-			}
-
-			.vol-photo-slider {
-				position: relative;
-				width: 100%;
-				height: 210px;
-				overflow: hidden;
-				background: #dde3ec;
-			}
-
-			.vol-photo-slide {
-				display: none;
-				width: 100%;
-				height: 100%;
-			}
-
-			.vol-photo-slide.active {
-				display: block;
-			}
-
-			.vol-photo-slide img {
-				width: 100%;
-				height: 210px;
-				object-fit: cover;
-				display: block;
-			}
-
-			.vol-photo-btn {
-				position: absolute;
-				top: 50%;
-				transform: translateY(-50%);
-				background: rgba(0, 0, 0, 0.45);
-				border: none;
-				color: #fff;
-				width: 32px;
-				height: 32px;
-				border-radius: 50%;
-				font-size: 18px;
-				cursor: pointer;
-				display: flex;
-				align-items: center;
-				justify-content: center;
-				transition: background 0.2s;
-				z-index: 2;
-				line-height: 1;
-			}
-
-			.vol-photo-btn:hover {
-				background: rgba(0, 0, 0, 0.7);
-			}
-
-			.vol-photo-btn.prev {
-				left: 8px;
-			}
-
-			.vol-photo-btn.next {
-				right: 8px;
-			}
-
-			.vol-photo-slider[data-total="1"] .vol-photo-btn {
-				display: none;
-			}
-
-			.vol-photo-dots {
-				position: absolute;
-				bottom: 8px;
-				left: 0;
-				right: 0;
-				display: flex;
-				justify-content: center;
-				gap: 5px;
-			}
-
-			.vol-photo-dot {
-				width: 6px;
-				height: 6px;
-				border-radius: 50%;
-				background: rgba(255, 255, 255, 0.5);
-				transition: background 0.2s;
-			}
-
-			.vol-photo-dot.active {
-				background: #fff;
-			}
-
-			.vol-photo-slider[data-total="1"] .vol-photo-dots {
-				display: none;
-			}
-
-			.vol-card-body {
-				padding: 22px 24px 26px;
-				flex: 1;
-				display: flex;
-				flex-direction: column;
-			}
-
-			.vol-card-tag {
-				font-size: 0.75rem;
-				font-weight: 700;
-				text-transform: uppercase;
-				letter-spacing: 1.2px;
-				color: #0d6efd;
-				margin-bottom: 7px;
-			}
-
-			.vol-card-title {
-				font-size: 1.1rem;
-				font-weight: 700;
-				color: #1a1a1a;
-				margin-bottom: 10px;
-				line-height: 1.35;
-			}
-
-			.vol-card-desc {
-				font-size: 0.91rem;
-				color: #666;
-				line-height: 1.7;
-				flex: 1;
-			}
-
-			.vol-card-year {
-				font-size: 0.78rem;
-				color: #aaa;
-				font-weight: 600;
-				text-transform: uppercase;
-				letter-spacing: 1px;
-				margin-top: 16px;
-			}
-
-			@media (max-width: 768px) {
-				.vol-grid {
-					grid-template-columns: 1fr;
-					max-width: 480px;
-				}
-
-				.pb-highlights {
-					grid-template-columns: repeat(2, 1fr);
-				}
-
-				.pb-timeline-grid {
-					grid-template-columns: repeat(2, 1fr);
-				}
-			}
-
-			@media (max-width: 480px) {
-				.pb-highlights {
-					grid-template-columns: 1fr 1fr;
-					gap: 10px;
-				}
-			}
-		</style>
-	</header>
-
-	<!-- HERO -->
-	<div id="billboard">
-		<div class="container-fluid">
-			<div class="row align-items-center py-10 py-lg-0">
-				<div class="col-md-6" data-aos="fade">
-					<img src="images/test6.png" class="img-fluid" alt="photographer">
-				</div>
-				<div class="col-md-6" data-aos="fade">
-					<div class="text-content">
-						<h2 class="display-1">Roman Albano</h2>
-						<h3 class="py-3">Accounting Undergraduate</h3>
-						<div class="description">
-							<p class="fs-4">Hello! I'm Roman, a tech savy accounting major at Rutgers Business School
-								driven towards success, ignited by self-growth.</p>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-
-	<!-- ABOUT -->
-	<section id="about" class="personal-info padding-large bg-primary">
-		<div class="container text-white text-white-50">
-			<div class="text-content text-center" data-aos="fade-up">
-				<div class="section-header">
-					<h3 class="section-title section-title-light display-6">About Me</h3>
-				</div>
-
-				<div class="description">
-					<p>_</p>
-
-					<p>Hello! I'm Roman, a driven Accounting major at Rutgers Business School in Newark. My journey into
-						business began after building a strong foundation in computer science and mathematics at NJIT.
-						This unique blend of skills gives me an analytical and detail oriented approach to finance, and
-						I am constantly pushing myself to learn and grow both inside and outside the classroom.</p>
-
-					<p>I take pride in putting real effort into everything I do. I believe that having a strong sense
-						of urgency and responsibility is important, and I am always willing to step up when new
-						challenges
-						come my way. I also value being a good teammate. If I finish my work early, I am the type of
-						person
-						who stays a little longer to help others so the whole team can succeed together.</p>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<!-- PERSONAL BRANDING -->
-	<section id="portfolio" data-aos="fade-up">
-		<div style="text-align:center; margin-bottom:32px; padding: 0 20px;">
-			<h3 class="section-title">My Personal Branding</h3>
-			<p class="section-subtitle">A snapshot of my journey and achievements</p>
-		</div>
-
-		<!-- Top highlights — always visible -->
-		<div class="pb-highlights">
-			<div class="pb-card">
-				<img class="pb-card-img" src="images/Volunteering Award.png" alt="Elite Recognition">
-				<div class="pb-card-body">
-					<span class="pb-card-era">Recent</span>
-					<p class="pb-card-title">Elite Recognition Accolade</p>
-					<p class="pb-card-year">Fall 2025</p>
-				</div>
-			</div>
-			<div class="pb-card">
-				<img class="pb-card-img" src="images/VTM.png" alt="Volunteer of the Month">
-				<div class="pb-card-body">
-					<span class="pb-card-era">Recent</span>
-					<p class="pb-card-title">Volunteer of the Month</p>
-					<p class="pb-card-year">Fall 2025</p>
-				</div>
-			</div>
-			<div class="pb-card">
-				<img class="pb-card-img" src="images/ras-logo.jpg" alt="Rutgers Accounting Society">
-				<div class="pb-card-body">
-					<span class="pb-card-era">Recent</span>
-					<p class="pb-card-title">Rutgers Accounting Society</p>
-					<p class="pb-card-year">Fall 2025</p>
-				</div>
-			</div>
-			<div class="pb-card">
-				<img class="pb-card-img" src="images/Top 10(2).png" alt="Top 10">
-				<div class="pb-card-body">
-					<span class="pb-card-era">High School</span>
-					<p class="pb-card-title">Top 10 Academic Achievement</p>
-					<p class="pb-card-year">High School</p>
-				</div>
-			</div>
-			<div class="pb-card">
-				<img class="pb-card-img" src="images/Robotics.jpg" alt="Robotics">
-				<div class="pb-card-body">
-					<span class="pb-card-era">High School</span>
-					<p class="pb-card-title">Robotics — District Champions</p>
-					<p class="pb-card-year">High School</p>
-				</div>
-			</div>
-			<div class="pb-card">
-				<img class="pb-card-img" src="images/Code Ninjas.jpg" alt="Code Ninjas">
-				<div class="pb-card-body">
-					<span class="pb-card-era">Post-Secondary</span>
-					<p class="pb-card-title">Code Ninjas Instructor</p>
-					<p class="pb-card-year">Post-Secondary</p>
-				</div>
-			</div>
-		</div>
-
-		<!-- Full timeline — hidden until toggled -->
-		<div class="pb-timeline-wrap" id="pb-full-timeline">
-
-			<p class="pb-era-label">University &amp; Professional</p>
-			<div class="pb-timeline-grid">
-				<div class="pb-tl-card"><img src="images/NJIT.jpg" alt="NJIT">
-					<div class="pb-tl-body">
-						<p class="pb-tl-title">NJIT — CS &amp; Mathematics</p>
-						<p class="pb-tl-year">Fall 2023</p>
-					</div>
-				</div>
-				<div class="pb-tl-card"><img src="images/FINEST.jpg" alt="Campus Clubs">
-					<div class="pb-tl-body">
-						<p class="pb-tl-title">Campus Involvement</p>
-						<p class="pb-tl-year">2023–2024</p>
-					</div>
-				</div>
-				<div class="pb-tl-card"><img src="images/Amazon Fresh.jpg" alt="Amazon Fresh">
-					<div class="pb-tl-body">
-						<p class="pb-tl-title">Amazon Fresh</p>
-						<p class="pb-tl-year">March 2025</p>
-					</div>
-				</div>
-				<div class="pb-tl-card"><img src="images/RBS.jpg" alt="Rutgers Business School">
-					<div class="pb-tl-body">
-						<p class="pb-tl-title">Rutgers Business School</p>
-						<p class="pb-tl-year">Fall 2025</p>
-					</div>
-				</div>
-			</div>
-
-			<p class="pb-era-label">High School &amp; Post-Secondary</p>
-			<div class="pb-timeline-grid">
-				<div class="pb-tl-card"><img src="images/Comp Sci Club.jpg" alt="CS Club">
-					<div class="pb-tl-body">
-						<p class="pb-tl-title">Computer Science Club VP</p>
-						<p class="pb-tl-year">High School</p>
-					</div>
-				</div>
-				<div class="pb-tl-card"><img src="images/Volleyball.jpg" alt="Volleyball">
-					<div class="pb-tl-body">
-						<p class="pb-tl-title">Varsity Volleyball</p>
-						<p class="pb-tl-year">High School</p>
-					</div>
-				</div>
-				<div class="pb-tl-card"><img src="images/Article.png" alt="Magazine Feature">
-					<div class="pb-tl-body">
-						<p class="pb-tl-title">Clifton Merchant Magazine Feature</p>
-						<p class="pb-tl-year">High School</p>
-					</div>
-				</div>
-				<div class="pb-tl-card"><img src="images/3D Camp2.png" alt="Summer Camps">
-					<div class="pb-tl-body">
-						<p class="pb-tl-title">Summer Camp Leadership</p>
-						<p class="pb-tl-year">Post-Secondary</p>
-					</div>
-				</div>
-			</div>
-
-		</div>
-
-		<button class="pb-toggle-btn" id="pb-toggle" onclick="toggleTimeline()">See Full Timeline</button>
-	</section>
-
-	<!-- VOLUNTEER EXPERIENCE -->
-	<section id="volunteer">
-		<div class="container" data-aos="fade-up">
-			<div style="text-align:center; margin-bottom:40px;">
-				<h3 class="section-title">Volunteer Experience</h3>
-				<p class="section-subtitle">Giving back to the communities that shaped me</p>
-			</div>
-		</div>
-		<div class="vol-grid">
-			<!-- CARD 4 (3 photo slots) — update tag, title, desc, year -->
-			<div class="vol-card">
-				<div class="vol-photo-slider" data-total="1">
-					<div class="vol-photo-slide active"> <img src="images/Volunteer/VITA CERT.jpg"
-							alt="Vita Certification"> </div> <button class="vol-photo-btn prev"
-						onclick="volPhotoNav(this, -1)">‹</button> <button class="vol-photo-btn next"
-						onclick="volPhotoNav(this, 1)">›</button>
-					<div class="vol-photo-dots"></div>
-				</div>
-				<div class="vol-card-body">
-					<p class="vol-card-tag">Ironbound Community Corporation</p>
-					<h4 class="vol-card-title">VITA Advanced Volunteer</h4>
-					<p class="vol-card-desc">Volunteer as a VITA Advanced tax preparer at Ironbound Community
-						Corporation, assisting community members with tax return preparation by conducting client
-						intake, gathering financial information, preparing returns, and reviewing completed filings with
-						clients before submission.</p>
-					<p class="vol-card-year">ONGOING SPRING 2026</p>
-				</div>
-			</div>
-			<!-- CARD 1 — Rutgers Community Day -->
-			<div class="vol-card">
-				<div class="vol-photo-slider" data-total="4">
-					<div class="vol-photo-slide active"><img src="images/Volunteer/V10 - Rutgers Community Day 3.png"
-							alt="Rutgers Community Day"></div>
-					<div class="vol-photo-slide"><img src="images/Volunteer/V2- Community Day 1.png"
-							alt="Rutgers Community Day"></div>
-					<div class="vol-photo-slide"><img src="images/Volunteer/V7 - Rutgers Community Day 1.png"
-							alt="Rutgers Community Day"></div>
-					<div class="vol-photo-slide"><img src="images/Volunteer/V8- Rutgers Community Day 2.png"
-							alt="Rutgers Community Day"></div>
-					<button class="vol-photo-btn prev" onclick="volPhotoNav(this, -1)">&#8249;</button>
-					<button class="vol-photo-btn next" onclick="volPhotoNav(this, 1)">&#8250;</button>
-					<div class="vol-photo-dots"></div>
-				</div>
-				<div class="vol-card-body">
-					<p class="vol-card-tag">Rutgers Community Day</p>
-					<h4 class="vol-card-title">Site Leader</h4>
-					<p class="vol-card-desc">Served as a Site Leader for Rutgers Community Day, leading 30+ volunteers
-						in a cleanup of Weequahic Sports Authority Park. Selected to deliver a speech to 200+ students
-						and faculty, sharing my experience and the impact of the day.</p>
-					<p class="vol-card-year">Fall 2025</p>
-				</div>
-			</div>
-
-			<!-- CARD 2 — Ironbound Community Corporation -->
-			<div class="vol-card">
-				<div class="vol-photo-slider" data-total="3">
-					<div class="vol-photo-slide active"><img src="images/Volunteer/V5 - ICC 2.png"
-							alt="Ironbound Community Center"></div>
-					<div class="vol-photo-slide"><img src="images/Volunteer/V4 - ICC 1.png"
-							alt="Ironbound Community Center"></div>
-					<div class="vol-photo-slide"><img src="images/Volunteer/ICC.png" alt="Ironbound Community Center">
-					</div>
-					<button class="vol-photo-btn prev" onclick="volPhotoNav(this, -1)">&#8249;</button>
-					<button class="vol-photo-btn next" onclick="volPhotoNav(this, 1)">&#8250;</button>
-					<div class="vol-photo-dots"></div>
-				</div>
-				<div class="vol-card-body">
-					<p class="vol-card-tag">Ironbound Community Corporation</p>
-					<h4 class="vol-card-title">Food Pantry Volunteer</h4>
-					<p class="vol-card-desc">Volunteered at Ironbound Community Corporation as a pantry volunteer,
-						helping unload donation trucks and organize incoming goods to keep the food pantry running
-						smoothly for the families it serves.</p>
-					<p class="vol-card-year">Fall 2025</p>
-				</div>
-			</div>
-
-			<!-- CARD 3 — Franciscan Charities -->
-			<div class="vol-card">
-				<div class="vol-photo-slider" data-total="1">
-					<div class="vol-photo-slide active"><img src="images/Volunteer/V3 - Fransiscan Charities 1.png"
-							alt="Franciscan Charities"></div>
-					<button class="vol-photo-btn prev" onclick="volPhotoNav(this, -1)">&#8249;</button>
-					<button class="vol-photo-btn next" onclick="volPhotoNav(this, 1)">&#8250;</button>
-					<div class="vol-photo-dots"></div>
-				</div>
-				<div class="vol-card-body">
-					<p class="vol-card-tag">Franciscan Charities</p>
-					<h4 class="vol-card-title">Clothing Drive Volunteer</h4>
-					<p class="vol-card-desc">Volunteered at Franciscan Charities, sorting and organizing clothing
-						donations including gloves, hats, sweaters, jackets, and more to help ensure those in need were
-						equipped for the season ahead.</p>
-					<p class="vol-card-year">Fall 2025</p>
-				</div>
-			</div>
-
-			<!-- CARD 4 — NJ Tree Foundation -->
-			<div class="vol-card">
-				<div class="vol-photo-slider" data-total="1">
-					<div class="vol-photo-slide active"><img src="images/Volunteer/V6 - NJ TREE FOUNDATION.png"
-							alt="NJ Tree Foundation"></div>
-					<button class="vol-photo-btn prev" onclick="volPhotoNav(this, -1)">&#8249;</button>
-					<button class="vol-photo-btn next" onclick="volPhotoNav(this, 1)">&#8250;</button>
-					<div class="vol-photo-dots"></div>
-				</div>
-				<div class="vol-card-body">
-					<p class="vol-card-tag">NJ Tree Foundation</p>
-					<h4 class="vol-card-title">Environmental Restoration Volunteer</h4>
-					<p class="vol-card-desc">Volunteered with the NJ Tree Foundation, participating in a community
-						tree-planting initiative aimed at promoting environmental sustainability and greening local
-						neighborhoods.</p>
-					<p class="vol-card-year">Fall 2025</p>
-				</div>
-			</div>
-
-		</div>
-	</section>
-
-	<!-- QUALIFICATIONS -->
-	<section id="services" class="padding-large bg-primary">
-		<div class="container text-white text-white-50" data-aos="fade-up">
-			<div class="section-header text-center">
-				<h3 class="section-title section-title-light display-6 border-white">Qualifications</h3>
-			</div>
-			<div class="row">
-				<div class="col-md-3" data-aos="fade-in" data-aos-delay="0">
-					<div class="py-md-3"><svg class="text-secondary" width="50" height="50">
-							<use xlink:href="#random-1"></use>
-						</svg>
-						<h4 class="text-capitalize my-3">Financial Metrics Tracker Application</h4>
-						<p>Developed a SQL-powered dashboard that tracks financial metrics, includes customizable
-							company watchlists, and offers admin controls to support smarter investment decisions.</p>
-					</div>
-				</div>
-				<div class="col-md-3" data-aos="fade-in" data-aos-delay="300">
-					<div class="py-md-3"><svg class="text-secondary" width="50" height="50">
-							<use xlink:href="#random-2"></use>
-						</svg>
-						<h4 class="text-capitalize my-3">Rutgers Accounting Society</h4>
-						<p>Active member of the Rutgers Accounting Society, engaging in volunteer work, networking
-							events, and professional workshops, while pursuing a committee role as a path toward future
-							e-board leadership.</p>
-					</div>
-				</div>
-				<div class="col-md-3" data-aos="fade-in" data-aos-delay="600">
-					<div class="py-md-3"><svg class="text-secondary" width="50" height="50">
-							<use xlink:href="#random-3"></use>
-						</svg>
-						<h4 class="text-capitalize my-3">Strong Communication and Customer Service Skills</h4>
-						<p>Developed strong communication and customer service skills through roles at Amazon Fresh,
-							teaching and mentoring at Code Ninjas, and leadership experience as Vice President of the
-							Computer Science Club.</p>
-					</div>
-				</div>
-				<div class="col-md-3" data-aos="fade-in" data-aos-delay="900">
-					<div class="py-md-3"><svg class="text-secondary" width="50" height="50">
-							<use xlink:href="#random-4"></use>
-						</svg>
-						<h4 class="text-capitalize my-3">Excel Certified | Developing Skills, Delivering More</h4>
-						<p>Excel Certified in Essential Training, actively building skills through coursework,
-							certifications, campus involvement, networking, and independent projects after transferring
-							to RBS.</p>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<!-- BLOG -->
-	<section id="blog" class="latest-blogs padding-large">
-		<div class="container" data-aos="fade-up">
-			<div class="section-header">
-				<h3 class="section-title display-6">Blog</h3>
-			</div>
-			<div class="row">
-				<div class="col-md-6">
-					<div class="post-content mb-5">
-						<div class="meta-tags text-uppercase text-gray d-flex gap-3 fs-6 mb-3 align-items-center">
-							<span class="meta-date">Sept.15.2025</span><span>&#xB7;</span>
-							<span class="meta-category"><a href="#">Values</a></span>
-						</div>
-						<h3 class="post-title mb-3"><a href="single.html">An Upwards Trend</a></h3>
-						<p>An Upwards Trend reflects my commitment to accelerating growth, outpacing competition, and
-							surpassing my own expectations. Though the transition to a new school, major, and
-							professional network brings uncertainty, my determination to succeed is stronger than my
-							doubts—and I'm prepared to put in the work to make it happen.</p>
-					</div>
-				</div>
-				<div class="col-md-6">
-					<div class="post-content mb-5">
-						<div class="meta-tags text-uppercase text-gray d-flex gap-3 fs-6 mb-3 align-items-center">
-							<span class="meta-date">Oct.15.2025</span><span>&#xB7;</span>
-							<span class="meta-category"><a href="#">Updates</a></span>
-						</div>
-						<h3 class="post-title mb-3"><a href="single.html">Hit the Ground Running!</a></h3>
-						<p>This past month, I've hit the ground running at Rutgers Business School by joining the
-							Rutgers Accounting Society as a Committee Member, connecting with other club leaders, and
-							volunteering as a Site Leader during Rutgers Community Day. Through these experiences and by
-							attending numerous networking events both on campus and in New York, I've built a strong
-							foundation for my growth in the business community.</p>
-					</div>
-				</div>
-				<div class="col-md-6">
-					<div class="post-content mb-5">
-						<div class="meta-tags text-uppercase text-gray d-flex gap-3 fs-6 mb-3 align-items-center">
-							<span class="meta-date">Oct.19.2025</span><span>&#xB7;</span>
-							<span class="meta-category"><a href="#">Career Journey</a></span>
-						</div>
-						<h3 class="post-title mb-3"><a href="single.html">Why Accounting?</a></h3>
-						<p>Many people have asked me, "Why did you switch to Accounting?" With such a strong background
-							in Computer Science, making this life-changing decision wasn't easy. But looking back, the
-							signs were always there.</p>
-						<p>While working at Code Ninjas, I found myself genuinely enjoying the moments that had nothing
-							to do with code. Adapting my communication style to each kid, making complex concepts feel
-							simple and fun, and building trust with parents — that client-facing side of the job was
-							what I looked forward to most. It made me realize I wanted a career where people were just
-							as central as the work itself.</p>
-						<p>At the same time, I was already double majoring in Computer Science and Mathematics and
-							started asking myself what field would let me put all of those skills to use in a meaningful
-							way. That's when my older brother, an accountant at CBIZ, gave me an inside look at the
-							industry. Hearing about his experiences firsthand opened my eyes to a field that was
-							analytical, structured, and deeply people-oriented all at once. I was immediately drawn to
-							it.</p>
-						<p>What sealed it for me was realizing how naturally my background translated. Accounting and
-							Computer Science are both rule-based and logical, and my foundation in math and coding only
-							sharpened the precision the field requires. On top of that, I wanted a career where I could
-							build lasting relationships, grow steadily within a firm, and one day become a partner.
-							Accounting checked every box, and I have not looked back since.</p>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<!-- CONTACT -->
-	<section id="contact" class="contact-detail">
-		<div class="container" data-aos="fade-up">
-			<div class="row align-items-center">
-				<div class="col-md-6"><img src="images/2nd Picture.png" alt="contact" class="img-fluid"></div>
-				<div class="col-md-6 detail-content py-5 py-lg-0">
-					<div class="text-content">
-						<div class="section-header">
-							<h2 class="section-title">Contact Me</h2>
-						</div>
-						<p>I would love to get suggestions from you.</p>
-						<div class="contact-info">
-							<p>Have questions? Email me directly:</p>
-							<a href="mailto:romanalbano411@gmail.com" class="btn btn-primary px-5 py-3">Email Me</a>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<script>
-		function toggleTimeline() {
-			const wrap = document.getElementById('pb-full-timeline');
-			const btn = document.getElementById('pb-toggle');
-			const isOpen = wrap.classList.contains('open');
-			wrap.classList.toggle('open', !isOpen);
-			btn.textContent = isOpen ? 'See Full Timeline' : 'Hide Timeline';
-		}
-
-		document.addEventListener('DOMContentLoaded', function () {
-			document.querySelectorAll('.vol-photo-slider').forEach(function (slider) {
-				const total = parseInt(slider.getAttribute('data-total')) || 1;
-				const dotsWrap = slider.querySelector('.vol-photo-dots');
-				slider._current = 0;
-				for (let i = 0; i < total; i++) {
-					const dot = document.createElement('span');
-					dot.className = 'vol-photo-dot' + (i === 0 ? ' active' : '');
-					dotsWrap.appendChild(dot);
-				}
-			});
-		});
-
-		function volPhotoNav(btn, dir) {
-			const slider = btn.closest('.vol-photo-slider');
-			const slides = slider.querySelectorAll('.vol-photo-slide');
-			const dots = slider.querySelectorAll('.vol-photo-dot');
-			const total = slides.length;
-			slides[slider._current].classList.remove('active');
-			dots[slider._current].classList.remove('active');
-			slider._current = (slider._current + dir + total) % total;
-			slides[slider._current].classList.add('active');
-			dots[slider._current].classList.add('active');
-		}
-	</script>
-
-</body>
-
-<footer id="footer" class="bg-primary">
-	<div class="container padding-large text-white text-white-50">
-		<div class="row">
-			<div class="footer-menu col-md-4">
-				<h3 class="widget-title section-title-light">Get In Touch</h3>
-				<ul class="list-unstyled">
-					<li><a href="mailto:romanalbano411@gmail.com">romanalbano411@gmail.com</a></li>
-				</ul>
-			</div>
-			<div class="footer-menu col-md-4">
-				<h3 class="widget-title section-title-light">Location</h3>
-				<ul class="list-unstyled" id="footer-menu">
-					<li>Based in New Jersey, USA</li>
-				</ul>
-			</div>
-			<div class="footer-menu social-links col-md-4">
-				<h3 class="widget-title section-title-light">My social links</h3>
-				<ul class="list-unstyled d-flex gap-4">
-					<li><a href="https://www.linkedin.com/in/romanalbano/"><svg width="30" height="30" fill="#0A66C2">
-								<use xlink:href="#linkedin"></use>
-							</svg></a></li>
-					<li><a href="https://github.com/RomanAlbano"><svg width="30" height="30" fill="black">
-								<use xlink:href="#github"></use>
-							</svg></a></li>
-				</ul>
-			</div>
-		</div>
-	</div>
-	<div class="footer-bottom border-top">
-		<div class="container text-white text-white-50">
-			<div class="copyright text-center py-4"></div>
-		</div>
-	</div>
+<!-- type: service (a person hired: an accounting student's portfolio)
+     deal: hero split, nav nav-split, close close-photo, footer footer-columns, rhythm surface-pairs,
+     buttons arrow, mark ring, palette three-stones (stone ground and muted olive: the quiet, paper-and-ledger
+     tone of an accounting office), type newsreader
+     moments: word-highlight in #vita -->
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="#experience">Experience</a></div>
+      <div class="nav__item">
+        <a class="nav__link" href="#volunteering">Volunteering <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <a class="menu-card span-3" href="#volunteering">
+              <div class="panel"><img class="frame__img" src="images/web/community-day-speech.webp" width="900" height="1186" srcset="images/web/community-day-speech-700.webp 700w, images/web/community-day-speech.webp 900w" sizes="(max-width: 639px) 700px, 900px" alt="Roman speaking to students at Rutgers Community Day" loading="lazy"></div>
+              <span class="t-card">Rutgers Community Day</span>
+              <span class="t-small muted">Site leader, fall 2025</span>
+            </a>
+            <a class="menu-card span-3" href="#vita">
+              <div class="panel"><img class="frame__img" src="images/web/vita-cert.webp" width="1000" height="770" srcset="images/web/vita-cert-700.webp 700w, images/web/vita-cert.webp 1000w" sizes="(max-width: 639px) 700px, 1000px" alt="Roman's VITA advanced tax certification" loading="lazy"></div>
+              <span class="t-card">VITA tax preparation</span>
+              <span class="t-small muted">20+ returns, spring 2026</span>
+            </a>
+            <a class="menu-card span-3" href="#volunteering">
+              <div class="panel"><img class="frame__img" src="images/web/nj-tree.webp" width="900" height="1192" srcset="images/web/nj-tree-700.webp 700w, images/web/nj-tree.webp 900w" sizes="(max-width: 639px) 700px, 900px" alt="Roman planting a tree with the NJ Tree Foundation" loading="lazy"></div>
+              <span class="t-card">NJ Tree Foundation</span>
+              <span class="t-small muted">Tree planting, fall 2025</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#story">Story</a></div>
+      <div class="nav__item"><a class="nav__link" href="#education">Education</a></div>
+    </nav>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="ring" aria-hidden="true"></span>Roman Albano</a>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="mailto:romanalbano411@gmail.com">Email Roman</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>Newark, class of 2028, GPA 4.0</p>
+        <h1 id="hero-h">Accounting student at Rutgers</h1>
+        <p class="hero__lead">I’m Roman Albano. After two years of computer science at NJIT, I prepare tax returns and run outreach for the Rutgers Accounting Society.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="mailto:romanalbano411@gmail.com">Email Roman<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#experience">See my experience</a></div>
+      </div>
+      <div class="hero__media span-6 start-7">
+        <img src="images/web/hero-portrait.webp" width="742" height="896" alt="Roman Albano in a grey suit jacket and light blue shirt" style="--ly-pos: 50% 20%" fetchpriority="high" data-source="client" data-subject="portrait of Roman">
+        <div class="ly-float">
+          <div class="ly-float__row"><span class="ly-live">Since June 2026</span></div>
+          <div class="ly-float__title">Co-Director of Community Outreach, Rutgers Accounting Society</div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="experience" style="--hm: 2" aria-labelledby="experience-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="experience-h">Four roles since 2022</h2><p>From teaching kids to code to preparing tax returns.</p></div>
+      <div class="grid grid--top fill" data-peek>
+        <ul class="rows span-5">
+          <li data-peek-to="ras" tabindex="0"><span class="rows__name">Rutgers Accounting Society</span><p>Co-direct outreach with partners like ASCM and NABA; 8+ events planned and the society’s website co-built.</p><span class="rows__value">2026–now</span></li>
+          <li data-peek-to="vita" tabindex="0"><span class="rows__name">VITA tax preparer</span><p>Advanced certified at Ironbound Community Corporation, preparing federal and state returns.</p><span class="rows__value">Spring 2026</span></li>
+          <li data-peek-to="amazon" tabindex="0"><span class="rows__name">Amazon Fresh</span><p>Cross-trained in six departments; cycle counts on 1,000+ products a month.</p><span class="rows__value">2025–2026</span></li>
+          <li data-peek-to="ninjas" tabindex="0"><span class="rows__name">Code Ninjas</span><p>Taught 90+ students a week in Java, JavaScript and Python; ran 20+ summer camps.</p><span class="rows__value">2022–2024</span></li>
+        </ul>
+        <div class="frame frame--photo frame--fill span-6 start-7">
+          <img class="frame__img" data-peek-for="ras" src="images/web/ras-award.webp" width="1000" height="1030" srcset="images/web/ras-award-700.webp 700w, images/web/ras-award.webp 1000w" sizes="(max-width: 639px) 700px, 1000px" alt="Roman holding two certificates at Rutgers Business School" data-source="client" data-subject="Roman with awards">
+          <img class="frame__img" data-peek-for="vita" src="images/web/vita-cert.webp" width="1000" height="770" srcset="images/web/vita-cert-700.webp 700w, images/web/vita-cert.webp 1000w" sizes="(max-width: 639px) 700px, 1000px" alt="VITA/TCE advanced certification issued to Roman Albano" hidden data-source="client" data-subject="certificate">
+          <img class="frame__img" data-peek-for="amazon" src="images/web/amazon-fresh.webp" width="1200" height="900" srcset="images/web/amazon-fresh-700.webp 700w, images/web/amazon-fresh.webp 1200w" sizes="(max-width: 639px) 700px, 1200px" alt="The Amazon Fresh Woodland Park team in the store" hidden data-source="client" data-subject="store team">
+          <img class="frame__img" data-peek-for="ninjas" src="images/web/code-ninjas-camp.webp" width="489" height="334" alt="Students at a Code Ninjas 3D design camp" hidden data-source="client" data-subject="coding camp">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section statement" id="vita" data-moment="word-highlight" aria-label="VITA results">
+    <div class="wrap">
+      <p class="t-label">VITA at Ironbound Community Corporation</p>
+      <p class="mo-wh__text">Between January and April 2026 I prepared more than 20 federal and state tax returns for Newark families, and together they got back over <strong>$19,400</strong> in refunds.</p>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="volunteering" style="--hm: 2" aria-labelledby="volunteering-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="volunteering-h">Volunteering in Newark. <span class="muted">Volunteer of the Month, fall 2025.</span></h2></div>
+      <div class="grid">
+        <article class="card card--row card--open span-4">
+          <h3>Led 30+ volunteers on Community Day</h3>
+          <p>Site leader for a park cleanup, then a speech to 200+ students and staff.</p>
+          <div class="panel"><img class="frame__img" src="images/web/community-day-speech.webp" width="900" height="1186" srcset="images/web/community-day-speech-700.webp 700w, images/web/community-day-speech.webp 900w" sizes="(max-width: 639px) 700px, 900px" alt="Roman speaking into a microphone to a room of students" loading="lazy" style="object-position: 50% 30%"></div>
+        </article>
+        <article class="card card--row card--open span-4">
+          <h3>Sorted winter coats for Newark families</h3>
+          <p>Gloves, hats and jackets organized with Franciscan Charities.</p>
+          <div class="panel"><img class="frame__img" src="images/web/franciscan.webp" width="900" height="677" srcset="images/web/franciscan-700.webp 700w, images/web/franciscan.webp 900w" sizes="(max-width: 639px) 700px, 900px" alt="A group of student volunteers at Franciscan Charities" loading="lazy"></div>
+        </article>
+        <article class="card card--row card--open span-4">
+          <h3>Planted trees on Newark streets</h3>
+          <p>A neighborhood planting day with the NJ Tree Foundation.</p>
+          <div class="panel"><img class="frame__img" src="images/web/nj-tree.webp" width="900" height="1192" srcset="images/web/nj-tree-700.webp 700w, images/web/nj-tree.webp 900w" sizes="(max-width: 639px) 700px, 900px" alt="Roman shoveling soil beside a newly planted tree" loading="lazy"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="story" aria-labelledby="story-h">
+    <div class="wrap">
+      <div class="grid grid--top fill">
+        <div class="span-5 stack-4">
+          <h2 id="story-h">From computer science to accounting</h2>
+          <p class="t-lead">Teaching at Code Ninjas showed me I liked the people side most: explaining hard ideas and earning parents’ trust.</p>
+          <p class="t-lead">Accounting asks for the same rule-based thinking as code, with clients at the center. My older brother, an accountant at CBIZ, showed me the work, and I transferred to Rutgers Business School in 2025.</p>
+        </div>
+        <div class="frame frame--photo frame--fill span-6 start-7">
+          <img class="frame__img" src="images/web/njit.webp" width="1300" height="867" srcset="images/web/njit-700.webp 700w, images/web/njit.webp 1300w" sizes="(max-width: 639px) 700px, 1300px" loading="lazy" alt="The brick Eberhardt Hall at NJIT behind a lawn" data-source="client" data-subject="NJIT campus">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="before" aria-labelledby="before-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="before-h">Life before Rutgers</h2><p>In high school in Clifton I was vice president of the computer science club, played varsity volleyball, won a robotics district title and graduated in the top 10.</p></div>
+      <div class="grid fill">
+        <div class="frame frame--photo span-6" style="height: 100%"><img class="frame__img" src="images/web/cs-club.webp" width="900" height="599" srcset="images/web/cs-club-700.webp 700w, images/web/cs-club.webp 900w" sizes="(max-width: 639px) 700px, 900px" alt="Computer science club members in a group photo" loading="lazy" data-source="client" data-subject="computer science club"></div>
+        <div class="frame frame--photo span-6" style="height: 100%"><img class="frame__img" src="images/web/volleyball.webp" width="900" height="504" srcset="images/web/volleyball-700.webp 700w, images/web/volleyball.webp 900w" sizes="(max-width: 639px) 700px, 900px" alt="The varsity volleyball team in a gym" loading="lazy" data-source="client" data-subject="volleyball team"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="education" aria-labelledby="education-h">
+    <div class="wrap">
+      <div class="grid grid--top fill">
+        <div class="span-5 stack-4">
+          <h2 id="education-h">Education at Rutgers and NJIT</h2>
+          <ul class="rows">
+            <li><span class="rows__name">Rutgers Business School, Newark</span><p>BS in Accounting, expected May 2028</p><span class="rows__value">GPA 4.0</span></li>
+            <li><span class="rows__name">New Jersey Institute of Technology</span><p>Computer science and math: data structures, operating systems, data science</p><span class="rows__value">GPA 3.87</span></li>
+            <li><span class="rows__name">Tools</span><p>Excel, SQL, Python, Java, JavaScript, C++, HTML, CSS and PHP</p></li>
+          </ul>
+          <div class="tools">
+            <img data-icon="xlsx" width="32" height="32" loading="lazy" src="assets/icons/xlsx.svg" alt="Excel">
+            <img data-icon="mysql" width="32" height="32" loading="lazy" src="assets/icons/mysql.svg" alt="SQL">
+            <img data-icon="python" width="32" height="32" loading="lazy" src="assets/icons/python.svg" alt="Python">
+            <img data-icon="java" width="32" height="32" loading="lazy" src="assets/icons/java.svg" alt="Java">
+            <img data-icon="javascript" width="32" height="32" loading="lazy" src="assets/icons/javascript.svg" alt="JavaScript">
+            <img data-icon="c-plusplus" width="32" height="32" loading="lazy" src="assets/icons/c-plusplus.svg" alt="C++">
+          </div>
+        </div>
+        <div class="frame frame--photo frame--fill span-6 start-7">
+          <img class="frame__img" src="images/web/rbs.webp" width="1200" height="720" srcset="images/web/rbs-700.webp 700w, images/web/rbs.webp 1200w" sizes="(max-width: 639px) 700px, 1200px" loading="lazy" alt="The Rutgers Business School building in Newark" data-source="client" data-subject="Rutgers Business School">
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Accounting and tax internships</h2><p class="t-lead">Write to me about roles, projects or volunteering in Newark.</p></div>
+        <a class="btn btn--primary" href="mailto:romanalbano411@gmail.com">Email Roman<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="close__media"><img src="images/web/icc-group.webp" width="1170" height="879" srcset="images/web/icc-group-700.webp 700w, images/web/icc-group.webp 1170w" sizes="(max-width: 639px) 700px, 1170px" alt="Student volunteers posing at Ironbound Community Corporation" loading="lazy" data-source="client" data-subject="volunteer group"></div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="ring" aria-hidden="true"></span>Roman Albano</a>
+          <p class="footer__lede">Accounting student in Newark, New Jersey.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Experience</h3><ul><li><a href="#experience">Roles</a></li><li><a href="#vita">VITA</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Volunteering</h3><ul><li><a href="#volunteering">Newark</a></li><li><a href="#before">High school</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Story</h3><ul><li><a href="#story">Why accounting</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Education</h3><ul><li><a href="#education">Schools</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Roman Albano</span>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/romanalbano/" aria-label="LinkedIn"><svg class="ic ic-svg ic-24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+          <a href="https://github.com/RomanAlbano" aria-label="GitHub"><svg class="ic ic-svg ic-24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
 </footer>
 
-<script src="js/jquery-1.11.0.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"
-	integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm"
-	crossorigin="anonymous"></script>
-<script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
-<script type="text/javascript" src="js/plugins.js"></script>
-<script type="text/javascript" src="js/script.js"></script>
+<nav class="actionbar" aria-label="Quick actions">
+  <a class="btn btn--primary" href="mailto:romanalbano411@gmail.com">Email Roman</a>
+</nav>
 
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
 </html>
